@@ -1,6 +1,6 @@
 # AI Design Assistant
 
-A transparent AI-powered design generator that creates graphics and explains design decisions.
+A transparent AI-powered design generator that creates graphics and explains design decisions   
 
 ## Team: StackCrew
 
